@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img" aria-label="Clean open refrigerator interior with empty glass shelves and empty produce drawer">
+  <defs>
+    <linearGradient id="gf-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dfe8ee"/>
+      <stop offset="50%" stop-color="#edf3f7"/>
+      <stop offset="100%" stop-color="#cfdbe3"/>
+    </linearGradient>
+    <linearGradient id="gf-interior" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7fbff"/>
+      <stop offset="45%" stop-color="#eef5fb"/>
+      <stop offset="100%" stop-color="#d8e6f0"/>
+    </linearGradient>
+    <radialGradient id="gf-led-glow" cx="50%" cy="6%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#d8f2ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#eef5fb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gf-glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c3e6ef" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#eef9fc" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#b5dce8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="gf-door" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5f8fb"/>
+      <stop offset="100%" stop-color="#cfd9e3"/>
+    </linearGradient>
+    <filter id="gf-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1f2c47" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Soft kitchen wall background -->
+  <rect width="560" height="320" fill="url(#gf-bg)"/>
+
+  <!-- Fridge Cabinet Exterior Shell -->
+  <g filter="url(#gf-shadow)">
+    <rect x="136" y="18" width="288" height="290" rx="14" fill="#c7d2dd" stroke="#9aa8b8" stroke-width="1.5"/>
+    <!-- Inner bright white cavity -->
+    <rect x="150" y="30" width="260" height="266" rx="8" fill="url(#gf-interior)" stroke="#b6c6d4" stroke-width="1"/>
+    <!-- Recessed inner side bevels for realistic depth -->
+    <polygon points="150,30 176,46 176,280 150,296" fill="#d9e4ee"/>
+    <polygon points="410,30 384,46 384,280 410,296" fill="#d5e1ec"/>
+    <rect x="176" y="46" width="208" height="234" fill="#f2f7fb"/>
+    <!-- Bright interior LED glow wash -->
+    <rect x="150" y="30" width="260" height="266" rx="8" fill="url(#gf-led-glow)"/>
+    <!-- Top LED bar lamp -->
+    <rect x="228" y="34" width="104" height="8" rx="4" fill="#ffffff" stroke="#b8e2f2" stroke-width="1.2"/>
+    <rect x="236" y="36" width="88" height="4" rx="2" fill="#e6f9ff"/>
+  </g>
+
+  <!-- Empty Glass Shelf 1 -->
+  <g>
+    <polygon points="164,102 396,102 384,92 176,92" fill="url(#gf-glass)" stroke="#9ac8d6" stroke-width="1"/>
+    <rect x="164" y="102" width="232" height="5" rx="1" fill="#edf4f8" stroke="#a6b9c9" stroke-width="0.9"/>
+  </g>
+
+  <!-- Empty Glass Shelf 2 -->
+  <g>
+    <polygon points="164,158 396,158 384,148 176,148" fill="url(#gf-glass)" stroke="#9ac8d6" stroke-width="1"/>
+    <rect x="164" y="158" width="232" height="5" rx="1" fill="#edf4f8" stroke="#a6b9c9" stroke-width="0.9"/>
+  </g>
+
+  <!-- Empty Glass Shelf 3 -->
+  <g>
+    <polygon points="164,212 396,212 384,202 176,202" fill="url(#gf-glass)" stroke="#9ac8d6" stroke-width="1"/>
+    <rect x="164" y="212" width="232" height="5" rx="1" fill="#edf4f8" stroke="#a6b9c9" stroke-width="0.9"/>
+  </g>
+
+  <!-- Back air vent slots -->
+  <g fill="#cad6e2">
+    <rect x="256" y="64" width="48" height="4" rx="2"/>
+    <rect x="256" y="72" width="48" height="4" rx="2"/>
+  </g>
+
+  <!-- Crisp empty produce crisper drawer at bottom -->
+  <g>
+    <rect x="164" y="226" width="232" height="58" rx="6" fill="#d8edf5" fill-opacity="0.7" stroke="#9ec4d4" stroke-width="1.3"/>
+    <rect x="172" y="234" width="216" height="42" rx="4" fill="#eef7fa" fill-opacity="0.65"/>
+    <!-- Recessed pull handle -->
+    <rect x="250" y="232" width="60" height="7" rx="3.5" fill="#c3d9e3" stroke="#94b5c4" stroke-width="0.9"/>
+    <text x="280" y="261" text-anchor="middle" fill="#6b8899" font-family="system-ui,sans-serif" font-size="9" font-weight="600" letter-spacing="1.2">CLEAN &amp; EMPTY</text>
+  </g>
+
+  <!-- Left Open Door (angled outward) -->
+  <g filter="url(#gf-shadow)">
+    <polygon points="62,24 146,32 146,294 62,306" fill="url(#gf-door)" stroke="#9eb0c0" stroke-width="1.2"/>
+    <!-- Empty door bins -->
+    <polygon points="74,78 138,82 138,108 74,106" fill="#dbeff7" fill-opacity="0.75" stroke="#98bdcc" stroke-width="1"/>
+    <polygon points="74,142 138,144 138,170 74,170" fill="#dbeff7" fill-opacity="0.75" stroke="#98bdcc" stroke-width="1"/>
+    <polygon points="74,210 138,210 138,238 74,242" fill="#dbeff7" fill-opacity="0.75" stroke="#98bdcc" stroke-width="1"/>
+    <!-- Magnetic gasket edge -->
+    <line x1="143" y1="32" x2="143" y2="294" stroke="#b6c3d0" stroke-width="3"/>
+  </g>
+
+  <!-- Right Open Door (angled outward) -->
+  <g filter="url(#gf-shadow)">
+    <polygon points="498,24 414,32 414,294 498,306" fill="url(#gf-door)" stroke="#9eb0c0" stroke-width="1.2"/>
+    <polygon points="486,78 422,82 422,108 486,106" fill="#dbeff7" fill-opacity="0.75" stroke="#98bdcc" stroke-width="1"/>
+    <polygon points="486,142 422,144 422,170 486,170" fill="#dbeff7" fill-opacity="0.75" stroke="#98bdcc" stroke-width="1"/>
+    <polygon points="486,210 422,210 422,238 486,242" fill="#dbeff7" fill-opacity="0.75" stroke="#98bdcc" stroke-width="1"/>
+    <line x1="417" y1="32" x2="417" y2="294" stroke="#b6c3d0" stroke-width="3"/>
+  </g>
+
+  <!-- Subtle clean sparkle stars inside empty fridge -->
+  <g fill="#72cc79">
+    <path d="M210 76 L213 84 L221 87 L213 90 L210 98 L207 90 L199 87 L207 84 Z" opacity="0.8"/>
+    <path d="M352 128 L354 134 L360 136 L354 138 L352 144 L350 138 L344 136 L350 134 Z" opacity="0.75"/>
+    <path d="M222 180 L224 185 L229 187 L224 189 L222 194 L220 189 L215 187 L220 185 Z" opacity="0.65"/>
+  </g>
+</svg>

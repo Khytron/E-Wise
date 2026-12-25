@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-label="Stacked e-waste devices against a bright blue sky">
+  <defs>
+    <linearGradient id="ib-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3f87c4"/>
+      <stop offset="56%" stop-color="#8cc4e8"/>
+      <stop offset="100%" stop-color="#e3f3fb"/>
+    </linearGradient>
+    <linearGradient id="ib-ground" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#72cc79"/>
+      <stop offset="100%" stop-color="#26532b"/>
+    </linearGradient>
+    <filter id="ib-shadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#173042" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Crisp blue sky backdrop -->
+  <rect width="480" height="300" fill="url(#ib-sky)"/>
+  <!-- Minimalist soft clouds -->
+  <g fill="#ffffff" opacity="0.72">
+    <ellipse cx="92" cy="64" rx="44" ry="15"/>
+    <ellipse cx="118" cy="54" rx="28" ry="14"/>
+    <ellipse cx="384" cy="72" rx="48" ry="16"/>
+    <ellipse cx="358" cy="62" rx="24" ry="12"/>
+  </g>
+  <!-- Distant gentle hills & green base -->
+  <path d="M0 242 Q130 206 248 232 T480 220 L480 300 L0 300 Z" fill="#a2dba6"/>
+  <path d="M0 256 Q160 232 320 252 T480 244 L480 300 L0 300 Z" fill="url(#ib-ground)"/>
+
+  <!-- Stacked E-Waste Pile -->
+  <g filter="url(#ib-shadow)">
+    <!-- Bottom: Old Desktop PC Tower horizontal -->
+    <rect x="76" y="210" width="212" height="52" rx="6" fill="#2c3745" stroke="#536378" stroke-width="1"/>
+    <rect x="92" y="222" width="66" height="12" rx="2" fill="#18202b"/>
+    <rect x="92" y="240" width="66" height="8" rx="2" fill="#18202b"/>
+    <circle cx="264" cy="236" r="8" fill="#4f5f73"/>
+    <circle cx="264" cy="236" r="4" fill="#f8a53d"/>
+
+    <!-- Bottom Right: Microwave box -->
+    <rect x="294" y="196" width="114" height="66" rx="7" fill="#d9e3ec" stroke="#8fa0b0" stroke-width="1"/>
+    <rect x="304" y="206" width="68" height="46" rx="4" fill="#233040"/>
+    <rect x="380" y="208" width="18" height="14" rx="2" fill="#72cc79"/>
+    <circle cx="389" cy="236" r="6" fill="#52606e"/>
+
+    <!-- Middle Left: Retro CRT/Square Monitor -->
+    <g transform="translate(100,118) rotate(-4)">
+      <rect x="0" y="0" width="118" height="96" rx="8" fill="#e6ecf2" stroke="#9aa8b8" stroke-width="1.2"/>
+      <rect x="12" y="12" width="94" height="66" rx="4" fill="#1f2c47"/>
+      <!-- Subtle crack line indicating retired e-waste -->
+      <path d="M58 12 L68 38 L52 52 L64 78" fill="none" stroke="#85a6c7" stroke-width="1.4" opacity="0.65"/>
+      <circle cx="98" cy="86" r="3" fill="#cf4e52"/>
+    </g>
+
+    <!-- Middle Right: Open Laptop stacked on top -->
+    <g transform="translate(226,120) rotate(5)">
+      <rect x="12" y="0" width="122" height="74" rx="6" fill="#3a4657" stroke="#64748b" stroke-width="1"/>
+      <rect x="18" y="6" width="110" height="62" rx="3" fill="#17202b"/>
+      <circle cx="72" cy="36" r="14" fill="#72cc79" opacity="0.35"/>
+      <polygon points="0,74 146,74 160,86 -12,86" fill="#9ea9b5"/>
+    </g>
+
+    <!-- Top Center: Exposed Circuit Board + Battery + Phone -->
+    <g transform="translate(182,78) rotate(-8)">
+      <rect x="0" y="0" width="76" height="46" rx="4" fill="#215230" stroke="#72cc79" stroke-width="1.2"/>
+      <rect x="12" y="10" width="22" height="22" rx="2" fill="#1a222b"/>
+      <line x1="40" y1="14" x2="64" y2="14" stroke="#f5d57a" stroke-width="2"/>
+      <line x1="40" y1="24" x2="64" y2="24" stroke="#f5d57a" stroke-width="2"/>
+      <line x1="40" y1="34" x2="58" y2="34" stroke="#f5d57a" stroke-width="2"/>
+    </g>
+
+    <!-- Smartphone resting on edge -->
+    <g transform="translate(274,72) rotate(16)">
+      <rect x="0" y="0" width="38" height="66" rx="7" fill="#1f2c47" stroke="#536885" stroke-width="1"/>
+      <rect x="4" y="6" width="30" height="54" rx="4" fill="#f8a53d" opacity="0.85"/>
+    </g>
+
+    <!-- Tangled cables accent -->
+    <path d="M84 260 Q60 250 68 232 Q76 218 96 226" fill="none" stroke="#1f2c47" stroke-width="4" stroke-linecap="round"/>
+    <path d="M402 256 Q426 248 424 230 Q420 218 408 220" fill="none" stroke="#cf4e52" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Crisp Editorial Corner Pill -->
+  <g transform="translate(24,22)">
+    <rect x="0" y="0" width="114" height="28" rx="14" fill="#ffffff" opacity="0.92"/>
+    <circle cx="16" cy="14" r="6" fill="#26532b"/>
+    <text x="30" y="18" fill="#1f2c47" font-family="system-ui,sans-serif" font-weight="700" font-size="11">SW110 E-Waste</text>
+  </g>
+</svg>

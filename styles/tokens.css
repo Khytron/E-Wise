@@ -1,0 +1,604 @@
+/* ==========================================================================
+   UM E-WISE — Design Tokens, Base Reset & Global Shell
+   Designer Spec p.25
+   ========================================================================== */
+
+:root {
+  /* Brand & Accent Colors */
+  --color-green: #26532b;
+  --color-green-dark: #1c3f20;
+  --color-green-step: #72cc79;
+  --color-mint: #d3f9d8;
+  --color-orange: #f8a53d;
+  --color-orange-hover: #e69329;
+  --color-orange-soft: #fff2df;
+  --color-price: #d96b27;
+
+  /* Neutrals */
+  --color-navy: #1f2c47;
+  --color-navy-muted: #4a5872;
+  --color-bg: #e6ebf0;
+  --color-surface: #cfd7df;
+  --color-surface-soft: #dfe5ec;
+  --color-white: #ffffff;
+  --color-border: #c1ccd8;
+
+  /* Semantic & Status */
+  --color-danger: #ef6f6f;
+  --color-danger-dark: #b9383b;
+  --color-status-pending: #cf4e52;
+  --color-status-review: #f4e683;
+  --color-status-resolved: #cdf9d9;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1180px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(31, 44, 71, 0.06);
+  --shadow-md: 0 8px 24px rgba(31, 44, 71, 0.09);
+  --shadow-lg: 0 16px 40px rgba(31, 44, 71, 0.12);
+  --shadow-orange: 0 0 0 3px rgba(248, 165, 61, 0.28), 0 8px 20px rgba(248, 165, 61, 0.22);
+
+  /* Transitions */
+  --transition-fast: 160ms ease;
+  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index layers */
+  --z-header: 100;
+  --z-toast: 300;
+}
+
+/* Base Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  color: var(--color-navy);
+  background-color: var(--color-bg);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  margin: 0;
+  color: var(--color-green);
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-orange);
+  outline-offset: 2px;
+}
+
+/* Accessibility Helpers */
+.ew-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.ew-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 999;
+  padding: var(--space-3) var(--space-5);
+  background: var(--color-green);
+  color: var(--color-white);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  font-weight: 600;
+}
+
+.ew-skip-link:focus {
+  left: var(--space-4);
+}
+
+/* Layout Containers */
+.ew-container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.ew-main {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ew-main:focus {
+  outline: none;
+}
+
+.ew-view-enter {
+  animation: ewFadeIn var(--transition-base);
+}
+
+@keyframes ewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   Global Navigation Bar (shown on all routes except #home)
+   ========================================================================== */
+.ew-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  width: 100%;
+}
+
+.ew-header[hidden] {
+  display: none;
+}
+
+.ew-nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: min(100%, 1320px);
+  margin-inline: auto;
+  padding: 0.7rem 1.5rem;
+  background-color: var(--color-surface);
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 16px rgba(31, 44, 71, 0.08);
+}
+
+.ew-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  padding: 2px 4px 2px 2px;
+  transition: opacity var(--transition-fast);
+}
+
+.ew-brand:hover {
+  opacity: 0.88;
+}
+
+.ew-logo-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--color-white);
+  color: var(--color-green);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.ew-logo-box svg {
+  width: 30px;
+  height: 30px;
+}
+
+.ew-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.ew-brand-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: var(--color-green);
+}
+
+.ew-brand-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--color-navy-muted);
+}
+
+.ew-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ew-nav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.52rem 1rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  white-space: nowrap;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.ew-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.55);
+  color: var(--color-green);
+}
+
+.ew-nav-link.is-active {
+  background-color: var(--color-mint);
+  color: var(--color-green-dark);
+  box-shadow: inset 0 0 0 1px rgba(38, 83, 43, 0.14);
+}
+
+.ew-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--color-white);
+  color: var(--color-green);
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.ew-menu-toggle:hover {
+  background-color: var(--color-mint);
+}
+
+.ew-menu-toggle svg {
+  width: 22px;
+  height: 22px;
+}
+
+@media (max-width: 860px) {
+  .ew-nav {
+    padding: 0.65rem 1rem;
+  }
+
+  .ew-brand-sub {
+    display: none;
+  }
+
+  .ew-menu-toggle {
+    display: inline-flex;
+  }
+
+  .ew-nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0.75rem;
+    right: 0.75rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    padding: 0.75rem;
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--color-surface);
+  }
+
+  .ew-nav-links.is-open {
+    display: flex;
+    animation: ewFadeIn 180ms ease;
+  }
+
+  .ew-nav-link {
+    justify-content: flex-start;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+  }
+}
+
+/* ==========================================================================
+   Global Footer Banner (hidden on #home)
+   ========================================================================== */
+.ew-footer {
+  margin-top: var(--space-12);
+  background-color: var(--color-green);
+  color: var(--color-white);
+  padding: 2rem 1rem;
+}
+
+.ew-footer[hidden] {
+  display: none;
+}
+
+.ew-footer-inner {
+  width: min(100% - 1rem, var(--container-max));
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.55rem;
+}
+
+.ew-footer-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  color: var(--color-white);
+  letter-spacing: -0.01em;
+}
+
+.ew-footer-subtitle {
+  font-size: 0.96rem;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 56ch;
+}
+
+.ew-footer-credit {
+  margin-top: 0.45rem;
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.65);
+  letter-spacing: 0.01em;
+}
+
+/* ==========================================================================
+   Shared Buttons, Status Pills & Toast Notifications
+   ========================================================================== */
+.ew-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.72rem 1.45rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.1;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.ew-btn:active {
+  transform: translateY(1px);
+}
+
+.ew-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.ew-btn-orange {
+  background-color: var(--color-orange);
+  color: var(--color-navy);
+  box-shadow: 0 4px 12px rgba(248, 165, 61, 0.3);
+}
+
+.ew-btn-orange:hover {
+  background-color: var(--color-orange-hover);
+  box-shadow: 0 6px 16px rgba(230, 147, 41, 0.36);
+}
+
+.ew-btn-green {
+  background-color: var(--color-green);
+  color: var(--color-white);
+}
+
+.ew-btn-green:hover {
+  background-color: var(--color-green-dark);
+}
+
+.ew-btn-outline {
+  background-color: var(--color-white);
+  color: var(--color-green);
+  border: 1.5px solid var(--color-green);
+}
+
+.ew-btn-outline:hover {
+  background-color: var(--color-mint);
+}
+
+/* Status Pills */
+.ew-status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.28rem 0.8rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ew-status-pill.is-pending {
+  background-color: var(--color-status-pending);
+  color: var(--color-white);
+}
+
+.ew-status-pill.is-review {
+  background-color: var(--color-status-review);
+  color: #5b4d00;
+}
+
+.ew-status-pill.is-resolved {
+  background-color: var(--color-status-resolved);
+  color: var(--color-green-dark);
+}
+
+/* Toast Container */
+.ew-toast-container {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: min(360px, calc(100vw - 2rem));
+  pointer-events: none;
+}
+
+.ew-toast {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-navy);
+  color: var(--color-white);
+  font-size: 0.88rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-lg);
+  pointer-events: auto;
+  animation: ewFadeIn 200ms ease;
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.ew-toast.is-leaving {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.ew-toast svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.ew-toast--success {
+  background: var(--color-green);
+}
+
+.ew-toast--warning {
+  background: #a95a00;
+}
+
+.ew-toast--error {
+  background: var(--color-status-pending);
+}
+
+/* Fallback Not Found View */
+.ew-fallback {
+  width: min(100% - 2rem, 560px);
+  margin: 4rem auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  background: var(--color-surface-soft);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.ew-fallback h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.ew-fallback p {
+  color: var(--color-navy-muted);
+  margin-bottom: 1.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ew-view-enter,
+  .ew-nav-links.is-open,
+  .ew-toast {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

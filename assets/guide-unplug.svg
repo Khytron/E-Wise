@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" role="img" aria-label="Hand safely unplugging a white electrical plug from a wall socket">
+  <defs>
+    <linearGradient id="gu-wall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f8"/>
+      <stop offset="55%" stop-color="#dce4ec"/>
+      <stop offset="100%" stop-color="#bcc8d4"/>
+    </linearGradient>
+    <radialGradient id="gu-light" cx="28%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#fff9e6" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#e6ebf0" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#1f2c47" stop-opacity="0.22"/>
+    </radialGradient>
+    <linearGradient id="gu-plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d7dfe8"/>
+    </linearGradient>
+    <linearGradient id="gu-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1c29b"/>
+      <stop offset="65%" stop-color="#d99f72"/>
+      <stop offset="100%" stop-color="#bd8257"/>
+    </linearGradient>
+    <linearGradient id="gu-plug" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d6dde6"/>
+    </linearGradient>
+    <filter id="gu-shadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feDropShadow dx="6" dy="10" stdDeviation="9" flood-color="#1f2c47" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <!-- Wall with dramatic diagonal studio light -->
+  <rect width="560" height="320" fill="url(#gu-wall)"/>
+  <rect width="560" height="320" fill="url(#gu-light)"/>
+  <!-- Wall baseboard line -->
+  <rect x="0" y="290" width="560" height="30" fill="#cbd5df"/>
+  <line x1="0" y1="290" x2="560" y2="290" stroke="#aebac7" stroke-width="2"/>
+
+  <!-- Wall 3-pin Type G Socket (Malaysian context!) -->
+  <g transform="translate(86,74)" filter="url(#gu-shadow)">
+    <rect x="0" y="0" width="148" height="148" rx="14" fill="url(#gu-plate)" stroke="#b8c4d1" stroke-width="1.5"/>
+    <rect x="8" y="8" width="132" height="132" rx="10" fill="none" stroke="#e4ebf2" stroke-width="1.2"/>
+    <!-- Switch rocker (OFF position showing safety green dot) -->
+    <rect x="104" y="26" width="24" height="38" rx="4" fill="#e6ecf2" stroke="#b6c2ce" stroke-width="1"/>
+    <rect x="108" y="30" width="16" height="16" rx="2" fill="#d3f9d8"/>
+    <text x="116" y="42" text-anchor="middle" fill="#26532b" font-family="sans-serif" font-weight="700" font-size="8">OFF</text>
+    <!-- 3-pin rectangular socket holes -->
+    <rect x="52" y="48" width="16" height="24" rx="2" fill="#242e3b"/>
+    <rect x="28" y="86" width="22" height="14" rx="2" fill="#242e3b"/>
+    <rect x="70" y="86" width="22" height="14" rx="2" fill="#242e3b"/>
+    <!-- Screw caps -->
+    <circle cx="24" cy="126" r="5" fill="#cfd7df"/>
+    <circle cx="124" cy="126" r="5" fill="#cfd7df"/>
+  </g>
+
+  <!-- Subtle safety pull motion arrows -->
+  <g fill="none" stroke="#72cc79" stroke-width="3" stroke-linecap="round" opacity="0.88">
+    <path d="M242 126 H274"/>
+    <path d="M266 118 L274 126 L266 134"/>
+  </g>
+
+  <!-- White 3-pin Electrical Plug being pulled out cleanly -->
+  <g transform="translate(274,108)" filter="url(#gu-shadow)">
+    <!-- Thick cord curving downward cleanly -->
+    <path d="M108 86 Q132 146 118 220" fill="none" stroke="#dfe6ee" stroke-width="14" stroke-linecap="round"/>
+    <path d="M108 86 Q132 146 118 220" fill="none" stroke="#c3cdd8" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Metal brass prongs protruding from left side of plug -->
+    <rect x="-52" y="14" width="54" height="10" rx="2" fill="#c9a553" stroke="#8a6c29" stroke-width="1"/>
+    <rect x="-44" y="44" width="46" height="10" rx="2" fill="#c9a553" stroke="#8a6c29" stroke-width="1"/>
+    <rect x="-44" y="44" width="20" height="10" rx="1" fill="#1f252e"/>
+    <rect x="-44" y="62" width="46" height="10" rx="2" fill="#b38e3d" stroke="#8a6c29" stroke-width="1"/>
+    <rect x="-44" y="62" width="20" height="10" rx="1" fill="#1f252e"/>
+
+    <!-- Plug molded body -->
+    <path d="M0 10 Q0 0 12 0 H88 Q106 0 112 22 V68 Q112 88 90 88 H12 Q0 88 0 76 Z" fill="url(#gu-plug)" stroke="#b6c2ce" stroke-width="1.4"/>
+    <!-- Strain relief collar -->
+    <rect x="94" y="84" width="26" height="14" rx="5" fill="#cfd7df"/>
+    <!-- Grip grooves -->
+    <line x1="28" y1="22" x2="28" y2="66" stroke="#c5cfd9" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="40" y1="22" x2="40" y2="66" stroke="#c5cfd9" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="52" y1="22" x2="52" y2="66" stroke="#c5cfd9" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Stylized Hand safely gripping the plug body (NOT the cord) -->
+  <g filter="url(#gu-shadow)">
+    <!-- Wrist & forearm sleeve entering from right -->
+    <path d="M560 98 L442 120 L432 212 L560 228 Z" fill="#26532b"/>
+    <path d="M448 119 L430 122 L420 212 L438 214 Z" fill="#d3f9d8"/>
+    <!-- Palm -->
+    <path d="M432 128 Q396 122 362 122 Q336 122 332 148 Q326 196 368 212 Q408 220 426 206 Z" fill="url(#gu-skin)"/>
+    <!-- Index & middle fingers wrapping over top of plug body -->
+    <path d="M372 128 Q340 100 314 106 Q296 112 302 132 Q310 144 334 140 L368 148 Z" fill="url(#gu-skin)" stroke="#b87e54" stroke-width="1"/>
+    <!-- Fingernail detail -->
+    <ellipse cx="311" cy="116" rx="7" ry="5" fill="#f7dfd0" opacity="0.8"/>
+    <!-- Thumb securely pressing against front of plug -->
+    <path d="M388 188 Q342 178 308 164 Q292 158 296 142 Q302 128 324 134 Q358 144 398 158 Z" fill="url(#gu-skin)" stroke="#b87e54" stroke-width="1"/>
+    <ellipse cx="305" cy="144" rx="7" ry="5" fill="#f7dfd0" opacity="0.8"/>
+  </g>
+
+  <!-- Crisp corner safety badge -->
+  <g transform="translate(38,24)">
+    <rect x="0" y="0" width="142" height="30" rx="15" fill="#ffffff" opacity="0.92"/>
+    <circle cx="18" cy="15" r="8" fill="#72cc79"/>
+    <path d="M14 15 L17 18 L22 12" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="33" y="19" fill="#1f2c47" font-family="system-ui,sans-serif" font-weight="600" font-size="11">Pull by the plug</text>
+  </g>
+</svg>

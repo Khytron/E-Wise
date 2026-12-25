@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Minimalist silver 14-inch laptop with warm sandy dune wallpaper">
+  <defs>
+    <linearGradient id="dell-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#edf1f5"/>
+      <stop offset="68%" stop-color="#dde3ea"/>
+      <stop offset="100%" stop-color="#cfd6df"/>
+    </linearGradient>
+    <linearGradient id="dell-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2f6"/>
+      <stop offset="50%" stop-color="#c3ccd6"/>
+      <stop offset="100%" stop-color="#929da9"/>
+    </linearGradient>
+    <linearGradient id="sand-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c4969"/>
+      <stop offset="45%" stop-color="#7c8da6"/>
+      <stop offset="78%" stop-color="#d8be9e"/>
+      <stop offset="100%" stop-color="#f2d5a7"/>
+    </linearGradient>
+    <linearGradient id="sand-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5b884"/>
+      <stop offset="100%" stop-color="#b97b4c"/>
+    </linearGradient>
+    <linearGradient id="sand-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c98e5d"/>
+      <stop offset="100%" stop-color="#875232"/>
+    </linearGradient>
+    <filter id="dell-shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1f2c47" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="480" height="360" fill="url(#dell-bg)"/>
+  <!-- Desk horizon subtle line -->
+  <rect x="0" y="264" width="480" height="96" fill="#d3dbe4"/>
+  <ellipse cx="240" cy="292" rx="188" ry="18" fill="#aeb8c4" opacity="0.65"/>
+
+  <g filter="url(#dell-shadow)">
+    <!-- Display lid facing front -->
+    <rect x="102" y="64" width="276" height="178" rx="10" fill="url(#dell-body)" stroke="#9da8b5" stroke-width="1"/>
+    <rect x="108" y="70" width="264" height="166" rx="6" fill="#18202c"/>
+    <!-- Screen area -->
+    <clipPath id="dell-screen">
+      <rect x="115" y="78" width="250" height="150" rx="2"/>
+    </clipPath>
+    <g clip-path="url(#dell-screen)">
+      <rect x="115" y="78" width="250" height="150" fill="url(#sand-sky)"/>
+      <circle cx="292" cy="118" r="24" fill="#fff3d1" opacity="0.72"/>
+      <!-- Warm layered desert dunes -->
+      <path d="M115 170 Q185 130 250 164 T365 148 L365 228 L115 228 Z" fill="url(#sand-1)"/>
+      <path d="M115 188 Q210 154 290 184 T365 172 L365 228 L115 228 Z" fill="url(#sand-2)"/>
+      <path d="M115 208 Q185 190 268 206 T365 198 L365 228 L115 228 Z" fill="#633c25" opacity="0.7"/>
+      <!-- Desktop taskbar (Windows-style) -->
+      <rect x="115" y="213" width="250" height="15" fill="#1d2430" opacity="0.75"/>
+      <rect x="208" y="217" width="7" height="7" rx="1" fill="#58a6ff"/>
+      <rect x="222" y="217" width="7" height="7" rx="1.5" fill="#ffd166"/>
+      <rect x="236" y="217" width="7" height="7" rx="1.5" fill="#72cc79"/>
+      <rect x="250" y="217" width="7" height="7" rx="1.5" fill="#e6edf3"/>
+      <rect x="264" y="217" width="7" height="7" rx="1.5" fill="#f8a53d"/>
+      <!-- Glass reflection -->
+      <polygon points="115,78 210,78 148,228 115,228" fill="#ffffff" opacity="0.09"/>
+    </g>
+    <!-- Webcam -->
+    <circle cx="240" cy="74" r="1.8" fill="#4f6075"/>
+    <!-- Subtle brand bezel text -->
+    <text x="240" y="233" text-anchor="middle" fill="#8b97a6" font-family="system-ui,sans-serif" font-weight="600" font-size="6.5" letter-spacing="1.6">DELL</text>
+
+    <!-- Hinge -->
+    <rect x="114" y="242" width="252" height="5" fill="#596470"/>
+
+    <!-- Open silver deck perspective -->
+    <polygon points="102,245 378,245 416,284 64,284" fill="url(#dell-body)" stroke="#9da8b5" stroke-width="1"/>
+    <!-- Recessed keyboard -->
+    <polygon points="124,251 356,251 372,267 108,267" fill="#2d3644"/>
+    <g stroke="#dce3ea" stroke-width="1" opacity="0.48">
+      <line x1="122" y1="255" x2="358" y2="255"/>
+      <line x1="118" y1="259" x2="362" y2="259"/>
+      <line x1="114" y1="263" x2="366" y2="263"/>
+    </g>
+    <!-- Trackpad -->
+    <polygon points="205,270 275,270 280,280 200,280" fill="#cfd6df" stroke="#9da8b5" stroke-width="0.8"/>
+
+    <!-- Front edge -->
+    <polygon points="64,284 416,284 412,292 68,292" fill="#8c97a3"/>
+    <rect x="220" y="286" width="40" height="3" rx="1.5" fill="#596470"/>
+  </g>
+</svg>

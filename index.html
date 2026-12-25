@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UM E-WISE — Electronic Waste Management</title>
+  <meta name="description" content="Universiti Malaya Electronic Waste Management prototype: E-Waste Guide, Marketplace, Issue Reporting, and Information Hub.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/guide.css">
+  <link rel="stylesheet" href="styles/sections.css">
+</head>
+<body>
+  <a href="#app" class="ew-skip-link">Skip to main content</a>
+
+  <!-- Global Navigation Bar (hidden on #home) -->
+  <header id="ew-header" class="ew-header" hidden>
+    <nav class="ew-nav" aria-label="Primary navigation">
+      <a href="#home" class="ew-brand" aria-label="UM E-WISE Home">
+        <span class="ew-logo-box" id="ew-header-logo" aria-hidden="true"></span>
+        <span class="ew-brand-text">
+          <span class="ew-brand-title">UM E-WISE</span>
+          <span class="ew-brand-sub">UM Electronic Waste Management</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="ew-menu-toggle"
+        class="ew-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="ew-nav-links"
+      ></button>
+
+      <ul id="ew-nav-links" class="ew-nav-links">
+        <li><a href="#guide" class="ew-nav-link" data-nav="guide">E-Waste Guide</a></li>
+        <li><a href="#marketplace" class="ew-nav-link" data-nav="marketplace">Marketplace</a></li>
+        <li><a href="#report" class="ew-nav-link" data-nav="report">Report E-Waste</a></li>
+        <li><a href="#info" class="ew-nav-link" data-nav="info">Information</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Route Mount -->
+  <main id="app" class="ew-main" tabindex="-1"></main>
+
+  <!-- Global Footer Banner (hidden on #home) -->
+  <footer id="ew-footer" class="ew-footer" hidden>
+    <div class="ew-footer-inner">
+      <div class="ew-footer-copy">
+        <p class="ew-footer-title">Make a Sustainable Choice.</p>
+        <p class="ew-footer-subtitle">Every responsible decision contributes towards a greener campus.</p>
+      </div>
+      <p class="ew-footer-credit">WIX2002 OCC 10 - Team 3 | UM Zero Waste Campaign prototype</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notifications -->
+  <div id="ew-toast-container" class="ew-toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (classic script tags for direct file:// and HTTP compatibility) -->
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/views/home.js"></script>
+  <script src="js/views/market.js"></script>
+  <script src="js/views/report.js"></script>
+  <script src="js/views/info.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Dark-gray angled Acer laptop with vibrant rainbow abstract screen">
+  <defs>
+    <linearGradient id="acer-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f9fb"/>
+      <stop offset="100%" stop-color="#e2e7ed"/>
+    </linearGradient>
+    <linearGradient id="acer-chassis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a6573"/>
+      <stop offset="50%" stop-color="#353d47"/>
+      <stop offset="100%" stop-color="#1e242b"/>
+    </linearGradient>
+    <linearGradient id="acer-deck" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e5966"/>
+      <stop offset="55%" stop-color="#3c4552"/>
+      <stop offset="100%" stop-color="#272e38"/>
+    </linearGradient>
+    <linearGradient id="acer-rainbow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d3557"/>
+      <stop offset="28%" stop-color="#2a9d8f"/>
+      <stop offset="56%" stop-color="#f4a261"/>
+      <stop offset="82%" stop-color="#e76f51"/>
+      <stop offset="100%" stop-color="#6c5ce7"/>
+    </linearGradient>
+    <filter id="acer-shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="4" dy="14" stdDeviation="12" flood-color="#1a222d" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="480" height="360" fill="url(#acer-bg)"/>
+  <ellipse cx="240" cy="296" rx="184" ry="20" fill="#c3ccd6" opacity="0.72"/>
+
+  <g filter="url(#acer-shadow)">
+    <!-- Display lid angled slightly right -->
+    <polygon points="86,62 356,50 374,226 116,238" fill="url(#acer-chassis)" stroke="#6c7887" stroke-width="1"/>
+    <polygon points="94,69 349,57 366,220 123,231" fill="#12161c"/>
+
+    <clipPath id="acer-screen">
+      <polygon points="103,77 341,66 356,210 130,221"/>
+    </clipPath>
+    <g clip-path="url(#acer-screen)">
+      <rect x="96" y="60" width="268" height="168" fill="url(#acer-rainbow)"/>
+      <!-- Sweeping luminous ribbons -->
+      <path d="M90 156 C160 88, 250 198, 368 96 L368 232 L90 232 Z" fill="#f8a53d" opacity="0.62"/>
+      <path d="M90 184 C170 112, 260 220, 368 134 L368 232 L90 232 Z" fill="#3a86ff" opacity="0.65"/>
+      <path d="M90 202 C180 144, 270 230, 368 164 L368 232 L90 232 Z" fill="#1b263b" opacity="0.58"/>
+      <circle cx="176" cy="126" r="34" fill="#ffe66d" opacity="0.45"/>
+      <circle cx="294" cy="108" r="28" fill="#a8dadc" opacity="0.38"/>
+      <!-- Diagonal screen sheen -->
+      <polygon points="103,77 216,71 158,220 130,221" fill="#ffffff" opacity="0.1"/>
+      <!-- Subtle taskbar -->
+      <polygon points="128,208 355,197 356,210 130,221" fill="#0f1722" opacity="0.72"/>
+    </g>
+
+    <!-- Brand mark -->
+    <text x="242" y="229" text-anchor="middle" fill="#a0abb8" font-family="system-ui,sans-serif" font-size="7" font-weight="600" letter-spacing="2">acer</text>
+    <!-- Webcam -->
+    <circle cx="222" cy="68" r="2" fill="#4f6075"/>
+
+    <!-- Angled dark-gray base deck -->
+    <polygon points="116,238 374,226 420,272 78,292" fill="url(#acer-deck)" stroke="#687482" stroke-width="1"/>
+    <!-- Recessed keyboard -->
+    <polygon points="134,244 358,233 382,258 116,272" fill="#1d232b"/>
+    <g stroke="#9aa5b1" stroke-width="1.2" opacity="0.45">
+      <line x1="132" y1="249" x2="362" y2="238"/>
+      <line x1="126" y1="255" x2="368" y2="244"/>
+      <line x1="121" y1="261" x2="374" y2="249"/>
+      <line x1="118" y1="267" x2="378" y2="254"/>
+    </g>
+    <!-- Trackpad -->
+    <polygon points="212,272 284,268 294,279 214,284" fill="#323b47" stroke="#5f6b78" stroke-width="1"/>
+    <!-- Side ports & front lip -->
+    <polygon points="78,292 420,272 416,282 82,301" fill="#1d232b"/>
+    <circle cx="118" cy="292" r="2.2" fill="#72cc79"/>
+    <circle cx="128" cy="291" r="2" fill="#f8a53d"/>
+  </g>
+</svg>

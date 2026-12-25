@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Sleek silver laptop with warm sunset gradient display">
+  <defs>
+    <linearGradient id="lid-metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5eaf0"/>
+      <stop offset="50%" stop-color="#b8c3cf"/>
+      <stop offset="100%" stop-color="#7c8794"/>
+    </linearGradient>
+    <linearGradient id="deck-metal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dde3ea"/>
+      <stop offset="50%" stop-color="#eef2f6"/>
+      <stop offset="100%" stop-color="#a8b4c0"/>
+    </linearGradient>
+    <linearGradient id="sunset-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#283c63"/>
+      <stop offset="32%" stop-color="#8e4b62"/>
+      <stop offset="68%" stop-color="#f08a4b"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+    <linearGradient id="dune-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6ae6b"/>
+      <stop offset="100%" stop-color="#c95b45"/>
+    </linearGradient>
+    <linearGradient id="dune-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a3357"/>
+      <stop offset="100%" stop-color="#1f2c47"/>
+    </linearGradient>
+    <filter id="lap-shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1f2c47" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="320" fill="#ffffff"/>
+  <!-- Soft contact shadow -->
+  <ellipse cx="204" cy="252" rx="154" ry="20" fill="#d9e0e8"/>
+
+  <!-- Slight angled sleek laptop -->
+  <g filter="url(#lap-shadow)">
+    <!-- Display Lid -->
+    <polygon points="86,62 324,48 338,196 106,208" rx="10" fill="url(#lid-metal)" stroke="#9aa5b1" stroke-width="1"/>
+    <!-- Dark glass bezel -->
+    <polygon points="92,68 318,54 331,191 112,203" fill="#18202c"/>
+    <!-- Screen Wallpaper -->
+    <clipPath id="lap-screen-clip">
+      <polygon points="99,75 312,62 323,184 117,195"/>
+    </clipPath>
+    <g clip-path="url(#lap-screen-clip)">
+      <rect x="92" y="56" width="236" height="144" fill="url(#sunset-sky)"/>
+      <!-- Glowing sun orb -->
+      <circle cx="242" cy="112" r="28" fill="#fff0b3" opacity="0.9"/>
+      <circle cx="242" cy="112" r="46" fill="#ffd166" opacity="0.28"/>
+      <!-- Abstract layered sunset hills -->
+      <path d="M90 156 Q165 110 232 146 T335 128 L335 205 L90 205 Z" fill="url(#dune-1)"/>
+      <path d="M90 174 Q158 140 228 164 T335 152 L335 205 L90 205 Z" fill="url(#dune-2)"/>
+      <path d="M90 190 Q170 170 250 185 T335 176 L335 205 L90 205 Z" fill="#141e33"/>
+      <!-- Diagonal glass reflection -->
+      <polygon points="99,75 200,68 146,195 117,195" fill="#ffffff" opacity="0.1"/>
+      <!-- Minimal dock bar -->
+      <rect x="172" y="177" width="90" height="8" rx="4" fill="#ffffff" opacity="0.28"/>
+    </g>
+    <!-- Webcam dot -->
+    <circle cx="206" cy="66" r="2" fill="#4f6075"/>
+
+    <!-- Hinge shadow -->
+    <polygon points="106,208 338,196 336,204 104,215" fill="#5e6975"/>
+
+    <!-- Keyboard Deck -->
+    <polygon points="104,213 336,201 372,238 66,256" fill="url(#deck-metal)" stroke="#aeb9c4" stroke-width="1"/>
+    <!-- Recessed keyboard area -->
+    <polygon points="122,218 320,208 340,228 106,240" fill="#2c3645" opacity="0.88"/>
+    <!-- Crisp key rows -->
+    <g stroke="#dce3ea" stroke-width="1.2" opacity="0.55">
+      <line x1="126" y1="221" x2="318" y2="211"/>
+      <line x1="120" y1="226" x2="324" y2="215"/>
+      <line x1="115" y1="231" x2="329" y2="220"/>
+      <line x1="111" y1="236" x2="334" y2="225"/>
+    </g>
+    <!-- Trackpad -->
+    <polygon points="184,239 246,235 256,246 186,250" fill="#cbd3dc" stroke="#9ea9b5" stroke-width="0.9"/>
+
+    <!-- Front Aluminum Lip -->
+    <polygon points="66,256 372,238 369,246 68,263" fill="#8b96a3"/>
+    <rect x="200" y="246" width="38" height="3" rx="1.5" fill="#56616e" transform="rotate(-3.2 219 247)"/>
+  </g>
+</svg>
