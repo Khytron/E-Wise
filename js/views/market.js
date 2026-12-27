@@ -97,6 +97,9 @@
     var raw = String(url || '').trim();
     if (!raw) return fallback;
     if (/^data:image\/(png|jpe?g|webp|gif);base64,/i.test(raw)) return raw;
+    if (/^assets\/.*\.svg$/i.test(raw)) {
+      raw = raw.replace(/\.svg$/i, '.jpg');
+    }
     if (/^assets\/[a-zA-Z0-9_.\-\/]+$/.test(raw)) return raw;
     var safe = ewise().utils.safeUrl(raw);
     return safe || fallback;
