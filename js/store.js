@@ -294,6 +294,30 @@
       writeJson(KEYS.listings, initial);
       return initial;
     }
+    var seeds = seedListings();
+    var seedById = {};
+    for (var s = 0; s < seeds.length; s++) {
+      seedById[seeds[s].id] = seeds[s];
+    }
+    var migrated = false;
+    for (var i = 0; i < existing.length; i++) {
+      var item = existing[i];
+      if (!item || typeof item.image !== 'string') continue;
+      if (/^assets\/.*\.svg$/i.test(item.image)) {
+        var matchedSeed = seedById[item.id];
+        if (matchedSeed) {
+          item.image = matchedSeed.image;
+          item.description = matchedSeed.description;
+          item.contactLink = matchedSeed.contactLink;
+        } else {
+          item.image = item.image.replace(/\.svg$/i, '.jpg');
+        }
+        migrated = true;
+      }
+    }
+    if (migrated) {
+      writeJson(KEYS.listings, existing);
+    }
     return existing;
   }
 
@@ -331,6 +355,17 @@
       var initial = seedReports();
       writeJson(KEYS.reports, initial);
       return initial;
+    }
+    var migrated = false;
+    for (var i = 0; i < existing.length; i++) {
+      var rpt = existing[i];
+      if (rpt && typeof rpt.imageUrl === 'string' && /^assets\/.*\.svg$/i.test(rpt.imageUrl)) {
+        rpt.imageUrl = rpt.imageUrl.replace(/\.svg$/i, '.jpg');
+        migrated = true;
+      }
+    }
+    if (migrated) {
+      writeJson(KEYS.reports, existing);
     }
     return existing;
   }
