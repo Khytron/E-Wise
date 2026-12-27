@@ -21,10 +21,10 @@
   ];
 
   var DEFAULT_IMAGE_BY_CATEGORY = {
-    'Computer': 'assets/cat-computer.svg',
-    'Mobile Devices': 'assets/cat-mobile.svg',
-    'Accessories': 'assets/cat-accessories.svg',
-    'Home Electronics': 'assets/cat-home.svg'
+    'Computer': 'assets/cat-computer.jpg',
+    'Mobile Devices': 'assets/cat-mobile.jpg',
+    'Accessories': 'assets/cat-accessories.jpg',
+    'Home Electronics': 'assets/cat-home.jpg'
   };
 
   var DEVICE_ID_TO_LABEL = {
@@ -398,7 +398,7 @@
         price: Math.round(priceVal * 100) / 100,
         description: descVal || 'Pre-loved ' + typeVal.toLowerCase() + ' looking for a new home.',
         contactLink: contactVal,
-        image: uploadedDataUrl || DEFAULT_IMAGE_BY_CATEGORY[category] || 'assets/cat-computer.svg',
+        image: uploadedDataUrl || DEFAULT_IMAGE_BY_CATEGORY[category] || 'assets/cat-computer.jpg',
         createdAt: Date.now()
       };
 
@@ -426,7 +426,7 @@
         '<div class="sell-success-card">' +
           '<div class="sell-success-icon" aria-hidden="true">' + iconHtml('checkCircle') + '</div>' +
           '<h1 class="sell-success-title">Your Post Has Been Successfully Uploaded!</h1>' +
-          '<p class="sell-success-text">Thank you for helping give your device a second home and keeping working electronics out of landfills. Interested UM community members can now view your listing on the Marketplace.</p>' +
+          '<p class="sell-success-text">Your device has been successfully posted. Thank you for giving your electronics a second life.</p>' +
           (created
             ? '<div class="sell-success-badge">' +
                 '<span>' + utils.escapeHtml(created.title) + '</span>' +
@@ -490,7 +490,7 @@
       listWrap.innerHTML =
         '<div class="market-grid">' +
           items.map(function (item) {
-            var fallbackImg = DEFAULT_IMAGE_BY_CATEGORY[item.category] || 'assets/cat-computer.svg';
+            var fallbackImg = DEFAULT_IMAGE_BY_CATEGORY[item.category] || 'assets/cat-computer.jpg';
             var imgSrc = formatSafeImage(item.image, fallbackImg);
             var tagText = item.typeLabel || item.category || 'Device';
             return (
@@ -523,7 +523,7 @@
             '<span class="market-title-icon" aria-hidden="true">' + iconHtml('cart') + '</span>' +
             '<span>Marketplace</span>' +
           '</h1>' +
-          '<p class="market-subtitle">Discover affordable, pre-loved electronics shared by the University of Malaya community. Reuse first, recycle when ready.</p>' +
+          '<p class="market-subtitle">Explore, buy and sell pre-loved electronic devices. Give unused electronics a second life while reducing e-waste and promoting a more sustainable community.</p>' +
         '</header>' +
 
         '<div class="market-toolbar">' +
@@ -608,7 +608,7 @@
       return;
     }
 
-    var fallbackImg = DEFAULT_IMAGE_BY_CATEGORY[item.category] || 'assets/cat-computer.svg';
+    var fallbackImg = DEFAULT_IMAGE_BY_CATEGORY[item.category] || 'assets/cat-computer.jpg';
     var imgSrc = formatSafeImage(item.image, fallbackImg);
     var pillLabel = item.typeLabel || item.category || 'Device';
 

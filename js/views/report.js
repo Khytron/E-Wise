@@ -55,7 +55,7 @@
       '<section class="report-page">' +
         '<header class="report-header">' +
           '<h1 class="report-title">Report an Issue</h1>' +
-          '<p class="report-subtitle">Spotted improper e-waste dumping, overflowing bins, or damaged signage around campus? Let the sustainability team know or track your existing reports below.</p>' +
+          '<p class="report-subtitle">Together, we can make a difference in managing electronic waste responsibly. Let us know if you encounter any e-waste related issues or need assistance.</p>' +
         '</header>' +
 
         '<div class="report-hub-list">' +
@@ -101,7 +101,7 @@
         '<a href="#report" class="report-back">' + iconHtml('arrowLeft') + '<span>Back to Report Hub</span></a>' +
         '<header class="report-header">' +
           '<h1 class="report-title">Submit a Report</h1>' +
-          '<p class="report-subtitle">Provide accurate location and issue details so our campus e-waste team can verify and resolve it quickly.</p>' +
+          '<p class="report-subtitle">Encountered an issue related to e-waste? Fill in the form below to report the issue. Please provide accurate details so our team can review your report and take necessary action.</p>' +
         '</header>' +
 
         '<div class="report-card">' +
@@ -311,7 +311,7 @@
         '<div class="report-success-card">' +
           '<div class="report-success-icon" aria-hidden="true">' + iconHtml('checkCircle') + '</div>' +
           '<h1 class="report-success-title">Report Submitted Successfully</h1>' +
-          '<p class="report-success-text">Thank you for taking action to keep our campus clean and sustainable. Our team has received your report and will update its status once reviewed.</p>' +
+          '<p class="report-success-text">Thank you for bringing this e-waste issue to our attention. Your report has been received and will be reviewed by our team.</p>' +
           (lastId
             ? '<div class="report-success-badge">Report ID: <strong>' + utils.escapeHtml(lastId) + '</strong></div>'
             : '') +
@@ -364,8 +364,8 @@
       '<section class="report-page">' +
         '<a href="#report" class="report-back">' + iconHtml('arrowLeft') + '<span>Back to Report Hub</span></a>' +
         '<header class="report-header">' +
-          '<h1 class="report-title">Submitted Reports</h1>' +
-          '<p class="report-subtitle">Track the progress of e-waste issues reported to the University of Malaya team. Click the eye icon to inspect full details.</p>' +
+          '<h1 class="report-title">View Submitted Report</h1>' +
+          '<p class="report-subtitle">Keep track of the reports you have submitted. Review your report details and check their current status to stay updated on the progress of each report.</p>' +
         '</header>' +
 
         '<div class="table-wrap">' +

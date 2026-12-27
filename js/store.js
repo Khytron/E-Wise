@@ -307,7 +307,7 @@
       price: Number(obj.price) || 0,
       description: String(obj.description || '').trim(),
       contactLink: String(obj.contactLink || '').trim(),
-      image: obj.image || 'assets/cat-accessories.svg',
+      image: obj.image || 'assets/cat-accessories.jpg',
       createdAt: obj.createdAt || new Date().toISOString().slice(0, 10)
     };
     list.unshift(item);

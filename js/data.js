@@ -14,9 +14,9 @@
       fullTitle: 'Mobile Devices',
       marketCategory: 'Mobile Devices',
       defaultTypeLabel: 'Smartphone',
-      image: 'assets/cat-mobile.svg',
+      image: 'assets/cat-mobile.jpg',
       warning:
-        'Do not throw mobile devices into regular trash bins. Lithium-ion batteries can leak toxic chemicals or catch fire when crushed. Always check for swollen batteries and remove personal data before recycling.',
+        'Do not attempt to remove a built-in battery yourself. If it is swollen, leaking or damaged, do not charge, puncture, or send it through ordinary delivery. Contact the collection center for safe handling instructions.',
       steps: [
         {
           id: '1.1',
@@ -64,9 +64,9 @@
       fullTitle: 'Computers',
       marketCategory: 'Computer',
       defaultTypeLabel: 'Laptop',
-      image: 'assets/cat-computer.svg',
+      image: 'assets/cat-computer.jpg',
       warning:
-        'Computers contain lead, mercury, and sensitive personal data. Never dispose of laptops or desktops in household waste bins. Always wipe storage drives and handle damaged batteries carefully.',
+        'Do not dismantle the computer or remove internal components just to prepare it for recycling. Keep the device intact unless the authorised collection centre gives specific instructions.',
       steps: [
         {
           id: '1.1',
@@ -114,17 +114,17 @@
       fullTitle: 'Electronic Accessories',
       marketCategory: 'Accessories',
       defaultTypeLabel: 'Accessories',
-      image: 'assets/cat-accessories.svg',
+      image: 'assets/cat-accessories.jpg',
       warning:
-        'Small accessories such as power banks, earphones, and cables often contain hidden lithium batteries and copper wiring. Never burn cables or bin swollen power banks with regular waste.',
+        'Not every collection center accepts all small accessories. Confirm whether they accept items such as cables, headphones and powerbanks before visiting. Keep batteries separate only according to the collector\'s instructions.',
       steps: [
         {
           id: '1.1',
           shortLabel: 'Sort your accessories',
           title: 'Sort your accessories',
           description:
-            'Group items by type—chargers, USB cables, headphones, mice, keyboards, and power banks—so collection staff can sort recyclable materials quickly.',
-          image: 'assets/guide-accessories.svg'
+            'Group similar items such as cables, chargers and headphones.',
+          image: 'assets/guide-accessories.jpg'
         },
         {
           id: '1.2',
@@ -155,25 +155,25 @@
       fullTitle: 'Home Electronics',
       marketCategory: 'Home Electronics',
       defaultTypeLabel: 'Home Appliance',
-      image: 'assets/cat-home.svg',
+      image: 'assets/cat-home.jpg',
       warning:
-        'Large home appliances may hold residual electrical charge, refrigerants, or heavy metals. Always unplug completely before handling, never dismantle cooling coils yourself, and book licensed collection for bulky units.',
+        'Do not dismantle appliances or attempt to remove refrigerants, electrical components or internal parts yourself. Large appliances may require a special collection arrangement.',
       steps: [
         {
           id: '1.1',
           shortLabel: 'Switch off the appliance',
           title: 'Switch off the appliance',
           description:
-            'Turn off the wall switch and unplug the appliance completely. Allow kettles, irons, ovens, or heaters to cool down fully before moving them.',
-          image: 'assets/guide-unplug.svg'
+            'Turn off and unplug the appliance where safe to do so.',
+          image: 'assets/guide-unplug.jpg'
         },
         {
           id: '1.2',
           shortLabel: 'Remove personal belongings',
           title: 'Remove personal belongings',
           description:
-            'Empty fridges, microwaves, washing machines, or vacuum dust bins. Remove food trays, filters, water tanks, or personal items left inside.',
-          image: 'assets/guide-fridge.svg'
+            'Remove food, laundry, or other items inside the appliances.',
+          image: 'assets/guide-fridge.jpg'
         },
         {
           id: '1.3',
@@ -206,7 +206,7 @@
     fullTitle: 'Other Electronic Devices',
     marketCategory: 'Accessories',
     defaultTypeLabel: 'Electronic Device',
-    image: 'assets/cat-accessories.svg',
+    image: 'assets/cat-accessories.jpg',
     isOther: true,
     warning:
       'Unfamiliar electronics can still contain circuit boards, internal batteries, or toxic substances. Do not force open sealed casings or dispose of them in ordinary landfill bins.',
@@ -258,12 +258,12 @@
   var COLLECTION_POINTS = [
     {
       id: 'cp-erth',
-      name: 'ERTH (E-Waste Recycling Through Heroes)',
+      name: 'ERTH: Electronic Recycling Through Heroes (E-Waste)',
       shortName: 'ERTH Cyberjaya',
       area: 'Cyberjaya',
-      serviceType: 'Drop-off & Scheduled Pick-up',
-      hours: 'Mon-Fri 10.00-22.00',
-      address: 'G-3A, Block 2320, Century Square, Jalan Usahawan, 63000 Cyberjaya, Selangor',
+      serviceType: 'Waste-Management Service',
+      hours: 'Mon-Fri, 10.00 - 22.00',
+      address: 'Ground Floor, G-3A, Kanvas Retail @ Prima 5, Jalan Teknokrat, 63000 Cyberjaya, Selangor.',
       phone: '014-XXX XXXX',
       accepted: 'Phones, laptops, desktops, monitors, cables, printers',
       x: 48,
@@ -272,12 +272,12 @@
     },
     {
       id: 'cp-volt',
-      name: 'Volt Recycle',
+      name: 'Volt Recycle | E-Waste Recycling Kuala Lumpur & Selangor',
       shortName: 'Volt Recycle',
       area: 'KL Gateway Menara SuezCap 2',
-      serviceType: '24/7 Smart Drop-off Kiosk',
+      serviceType: 'Waste-Management Service',
       hours: '24 Hours',
-      address: 'KL Gateway Menara SuezCap 2, Jalan Kerinchi, Kampung Kerinchi, 59200 Kuala Lumpur',
+      address: 'KL Gateway, Menara SuezCap 2, Jalan Kerinchi, 59200 Kuala Lumpur',
       phone: '010-XXX XXXX',
       accepted: 'Smartphones, tablets, chargers, earbuds, small gadgets',
       x: 43,
@@ -336,9 +336,9 @@
       typeLabel: 'Laptop',
       price: 800,
       description:
-        'Well-maintained 14-inch Dell laptop with Intel Core i5, 8GB RAM, and 256GB SSD. Ideal for lectures, assignments, and everyday productivity. Battery holds around 4–5 hours and includes the original charger.',
-      contactLink: 'https://wa.me/601100000001?text=Hi%2C%20I%27m%20interested%20in%20the%20DELL%2014%20inch%20Laptop',
-      image: 'assets/market-dell.svg',
+        'Laptop is in good working condition with minimal scratches. The screen, keyboard and touchpad work perfectly. Battery still holds charge well. Suitable for students, office work and daily use.',
+      contactLink: 'https://wa.me/6011XXX_XXXX?s=t',
+      image: 'assets/market-dell.jpg',
       createdAt: '2026-12-10'
     },
     {
@@ -348,9 +348,9 @@
       typeLabel: 'Laptop',
       price: 650,
       description:
-        'Slim and lightweight Acer Aspire 5 in clean working condition. Great for coding, web research, and video calls. Keyboard and display are spotless; recently factory reset and ready for a new owner.',
+        'Laptop is fully functional with some visible scratches and signs of usage. Keyboard and screen are in good condition. Battery still lasts comfortably for lectures and assignments.',
       contactLink: 'https://wa.me/601100000002?text=Hi%2C%20I%27m%20interested%20in%20the%20Acer%20Aspire%205',
-      image: 'assets/market-acer.svg',
+      image: 'assets/market-acer.jpg',
       createdAt: '2026-12-11'
     },
     {
@@ -360,9 +360,9 @@
       typeLabel: 'Desktop',
       price: 580,
       description:
-        'Reliable IBM ThinkCentre S50 compact desktop unit suitable for lab setups, basic office work, or hobbyist Linux projects. Includes power cable and clean internal fan maintenance.',
+        'Classic IBM desktop computer in good working condition. Comes with a monitor and keyboard. Shows signs of age on the casing but runs reliably for basic tasks.',
       contactLink: 'https://wa.me/601100000003?text=Hi%2C%20I%27m%20interested%20in%20the%20IBM%20ThinkCentre%20S50',
-      image: 'assets/market-ibm.svg',
+      image: 'assets/market-ibm.jpg',
       createdAt: '2026-12-09'
     },
     {
@@ -374,7 +374,7 @@
       description:
         'Unlocked Samsung Galaxy S21 FE (128GB) in very good condition with minimal wear. Bright AMOLED screen, sharp triple camera, and accounts fully signed out after factory reset. Meet-up at UM KK8 or Perdanasiswa.',
       contactLink: 'https://wa.me/601100000004?text=Hi%2C%20I%27m%20interested%20in%20the%20Samsung%20Galaxy%20S21%20FE',
-      image: 'assets/market-phone.svg',
+      image: 'assets/market-phone.jpg',
       createdAt: '2026-12-12'
     },
     {
@@ -386,7 +386,7 @@
       description:
         'Industry-leading noise cancelling headphones with strong battery life and clean ear cushions. Comes with carrying case and USB-C charging cable. Perfect for quiet study sessions at the UM Central Library.',
       contactLink: 'https://wa.me/601100000005?text=Hi%2C%20I%27m%20interested%20in%20the%20Sony%20WH-1000XM4',
-      image: 'assets/market-headphones.svg',
+      image: 'assets/market-headphones.jpg',
       createdAt: '2026-12-13'
     }
   ];
@@ -447,36 +447,36 @@
       title: 'E-Waste Basics',
       subtitle: 'Understanding electronic waste.',
       icon: 'book',
-      image: 'assets/info-basics.svg',
+      image: 'assets/info-basics-1.jpg',
       description:
-        'Build a strong foundation on what counts as electronic waste in Malaysia, how it is classified, and why responsible handling matters for our campus and ecosystems.'
+        'Learn the fundamentals of electronic waste and understand why responsible management matters.'
     },
     {
       id: 'recycling-guide',
       title: 'Recycling Guide',
       subtitle: 'Learn proper disposal methods.',
       icon: 'recycle',
-      image: 'assets/info-recycle.svg',
+      image: 'assets/info-recycle-1.jpg',
       description:
-        'Practical guidance on preparing devices safely, finding licensed collection hubs near Universiti Malaya, and knowing which items belong in e-waste streams.'
+        'Learn how to dispose of and recycle electronic devices properly.'
     },
     {
       id: 'news',
       title: 'Latest News',
       subtitle: 'Updates and developments.',
       icon: 'news',
-      image: 'assets/info-news.svg',
+      image: 'assets/info-news-1.jpg',
       description:
-        'Explore awareness initiatives, Malaysian policy milestones, and emerging recovery technologies shaping cleaner circular electronics.'
+        'Stay informed about e-waste developments, initiatives and campaigns.'
     },
     {
       id: 'tips',
       title: 'Tips and Awareness',
       subtitle: 'Simple ways to reduce e-waste.',
       icon: 'bulb',
-      image: 'assets/info-tips.svg',
+      image: 'assets/info-tips-1.jpg',
       description:
-        'Everyday habits to extend gadget lifespan, cut down unnecessary upgrades, and make thoughtful consumption choices as a student.'
+        'Simple everyday practices to reduce electronic waste.'
     }
   ];
 
@@ -487,8 +487,8 @@
       categoryId: 'basics',
       title: 'What is e-waste?',
       summary:
-        'Learn how Malaysia defines electronic waste under Code SW110 of the Environmental Quality (Scheduled Wastes) Regulations 2005 and why it cannot go in normal bins.',
-      image: 'assets/info-basics.svg',
+        'In Malaysia, E-waste is categorized as Scheduled Wastes under the Code SW110, First Schedule, Environmental Quality (Scheduled Wastes) Regulations 2005.',
+      image: 'assets/info-basics-1.jpg',
       readTime: '4 min read',
       publishedDate: '02/12/2026',
       body: [
@@ -502,8 +502,8 @@
       categoryId: 'basics',
       title: 'Types of e-waste',
       summary:
-        'Explore the major categories of discarded electronics, from mobile phones and computing gear to cables, lighting, and household appliances.',
-      image: 'assets/cat-computer.svg',
+        'Technology is advancing rapidly, and every new device leaves hundreds of old ones behind. However, the e-waste problem is not all about cell phones and laptops. ICT equipment is only a small percentage of the world\'s e-waste. What else is e-waste?',
+      image: 'assets/info-basics-2.jpg',
       readTime: '3 min read',
       publishedDate: '04/12/2026',
       body: [
@@ -517,8 +517,8 @@
       categoryId: 'basics',
       title: 'Environmental impact of e-waste',
       summary:
-        'Discover how improper dumping contaminates soil, groundwater, and air—and how recycling reduces carbon emissions from mining new metals.',
-      image: 'assets/cat-home.svg',
+        'E-waste includes all your favourite gadgets. However useful they are while functioning, towards the end of their "useful" life, they are threatening majorly because of the danger they pose on the environment!',
+      image: 'assets/info-basics-3.jpg',
       readTime: '4 min read',
       publishedDate: '06/12/2026',
       body: [
@@ -534,8 +534,8 @@
       categoryId: 'recycling-guide',
       title: 'How to dispose of e-waste properly',
       summary:
-        'A simple step-by-step checklist covering data backup, account sign-out, safe battery checks, and choosing licensed drop-off or pickup options.',
-      image: 'assets/info-recycle.svg',
+        'E-waste comprises a wide range of electronic products that have reached the end of their life cycle. These products can contain hazardous substances which can pose health risks to both humans and wildlife.',
+      image: 'assets/info-recycle-1.jpg',
       readTime: '4 min read',
       publishedDate: '03/12/2026',
       body: [
@@ -549,8 +549,8 @@
       categoryId: 'recycling-guide',
       title: 'Where can you recycle e-waste?',
       summary:
-        'Find trusted collection centres around Universiti Malaya, Petaling Jaya, Kuala Lumpur, and Cyberjaya—including 24-hour smart kiosks.',
-      image: 'assets/cat-mobile.svg',
+        'If you\'re passionate and serious about recycling household waste, read on to learn more about e-waste management, and where and how to dispose of electronic and electrical items in Malaysia.',
+      image: 'assets/info-recycle-2.jpg',
       readTime: '3 min read',
       publishedDate: '05/12/2026',
       body: [
@@ -564,8 +564,8 @@
       categoryId: 'recycling-guide',
       title: 'What items can be recycled?',
       summary:
-        'Check which everyday gadgets, peripherals, batteries, and appliances are accepted—and which ones need special hazardous handling.',
-      image: 'assets/guide-accessories.svg',
+        'Find out which electronic devices and components are accepted at e-waste recycling facilities.',
+      image: 'assets/info-recycle-3.jpg',
       readTime: '3 min read',
       publishedDate: '07/12/2026',
       body: [
@@ -581,8 +581,8 @@
       categoryId: 'news',
       title: 'E-waste awareness campaign in Malaysia',
       summary:
-        'With Malaysia generating roughly 365,000 tons of e-waste each year, universities and communities are stepping up outreach to turn old habits around.',
-      image: 'assets/info-news.svg',
+        'Programs in the form of awareness campaigns are very important in ensuring that electrical and electronic waste or known as "e-waste" can be managed properly. According to data, Malaysians produce approximately 365,000 tons of e-waste every year.',
+      image: 'assets/info-news-1.jpg',
       readTime: '4 min read',
       publishedDate: '08/12/2026',
       body: [
@@ -596,8 +596,8 @@
       categoryId: 'news',
       title: "Malaysia's efforts towards better e-waste management",
       summary:
-        'From scheduled waste enforcement to Extended Producer Responsibility dialogues, see how national policy is strengthening circular electronics.',
-      image: 'assets/guide-unplug.svg',
+        'Learn about national efforts, environmental policies and initiatives to improve electronic waste management.',
+      image: 'assets/info-news-2.jpg',
       readTime: '4 min read',
       publishedDate: '09/12/2026',
       body: [
@@ -611,8 +611,8 @@
       categoryId: 'news',
       title: 'The future of e-waste recycling technology',
       summary:
-        'Automated AI sorting, gentler hydrometallurgical recovery, and modular product design are reshaping how old devices are transformed into new resources.',
-      image: 'assets/cat-accessories.svg',
+        'Discover new technologies and developments that are improving electronic waste recovery and recycling.',
+      image: 'assets/info-news-3.jpg',
       readTime: '3 min read',
       publishedDate: '11/12/2026',
       body: [
@@ -628,8 +628,8 @@
       categoryId: 'tips',
       title: 'How to reduce electronic waste',
       summary:
-        'Practical everyday strategies—repair first, borrow shared tools, donate working gear, and buy durable devices—that stop waste before it starts.',
-      image: 'assets/info-tips.svg',
+        'Reducing electronic waste begins with mindful, responsible choices. Take a moment today to review the devices in your home and choose one action you can implement.',
+      image: 'assets/info-tips-1.jpg',
       readTime: '3 min read',
       publishedDate: '01/12/2026',
       body: [
@@ -643,8 +643,8 @@
       categoryId: 'tips',
       title: 'Tips to extend the lifespan of your devices',
       summary:
-        'Simple maintenance habits for batteries, cooling vents, software updates, and storage that keep laptops and phones running smoothly for years.',
-      image: 'assets/guide-fridge.svg',
+        'Learn simple maintenance habits that can help keep your electronic devices working for longer.',
+      image: 'assets/info-tips-2.jpg',
       readTime: '4 min read',
       publishedDate: '07/12/2026',
       body: [
@@ -658,8 +658,8 @@
       categoryId: 'tips',
       title: 'Think before you throw: Responsible Electronic Consumption',
       summary:
-        'Pause before hitting "checkout" or tossing a sluggish gadget—ask three quick questions that save money and lighten your campus footprint.',
-      image: 'assets/cat-mobile.svg',
+        'Understand how choosing durable products, buying refurbished devices and donating usable electronics can reduce e-waste.',
+      image: 'assets/info-tips-3.jpg',
       readTime: '3 min read',
       publishedDate: '12/12/2026',
       body: [
@@ -677,7 +677,7 @@
       hint: '2 years old, screen intact, holds a 4-hour charge.',
       correctBin: 'resell',
       explanation: 'Still works great! Reset it and list it on the Marketplace so another student can reuse it.',
-      image: 'assets/market-dell.svg'
+      image: 'assets/market-dell.jpg'
     },
     {
       id: 'mg-swollen-battery',
@@ -685,7 +685,7 @@
       hint: 'Puffy casing, removed from an older smartphone.',
       correctBin: 'hazard',
       explanation: 'Swollen lithium-ion batteries are a fire risk and need isolated hazardous handling at a licensed facility.',
-      image: 'assets/cat-mobile.svg'
+      image: 'assets/cat-mobile.jpg'
     },
     {
       id: 'mg-usb-cables',
@@ -693,7 +693,7 @@
       hint: 'Frayed connectors that no longer charge any device.',
       correctBin: 'recycle',
       explanation: 'Unusable cables contain recoverable copper—bundle them neatly and drop them in an e-waste recycle bin.',
-      image: 'assets/guide-accessories.svg'
+      image: 'assets/guide-accessories.jpg'
     },
     {
       id: 'mg-cracked-fridge',
@@ -701,7 +701,7 @@
       hint: 'Bulky damaged unit with leaded glass or cooling coils.',
       correctBin: 'hazard',
       explanation: 'CRT monitors and damaged fridges contain toxic lead or refrigerants requiring specialist hazardous recovery.',
-      image: 'assets/guide-fridge.svg'
+      image: 'assets/guide-fridge.jpg'
     },
     {
       id: 'mg-charger',
@@ -709,7 +709,7 @@
       hint: 'Original fast charger in clean working condition.',
       correctBin: 'resell',
       explanation: 'Functional chargers are always in demand—resell, share, or donate instead of letting it turn into waste.',
-      image: 'assets/cat-accessories.svg'
+      image: 'assets/cat-accessories.jpg'
     },
     {
       id: 'mg-ipad',
@@ -717,7 +717,7 @@
       hint: 'Clean display, signs out cleanly, just no longer used.',
       correctBin: 'resell',
       explanation: 'Reuse beats recycling! Back up, factory reset, and pass it on to a new owner.',
-      image: 'assets/market-phone.svg'
+      image: 'assets/market-phone.jpg'
     },
     {
       id: 'mg-powerbank',
@@ -725,7 +725,7 @@
       hint: 'Chemical residue around the seam and odd smell.',
       correctBin: 'hazard',
       explanation: 'Leaking batteries release corrosive chemicals and must be handled strictly as hazardous e-waste.',
-      image: 'assets/info-recycle.svg'
+      image: 'assets/info-recycle-1.jpg'
     },
     {
       id: 'mg-mouse',
@@ -733,7 +733,7 @@
       hint: 'Sensor failed permanently, plastic shell still intact.',
       correctBin: 'recycle',
       explanation: 'Dead peripherals carry small circuit boards and wiring—perfect for campus e-waste recycling drop-off.',
-      image: 'assets/cat-computer.svg'
+      image: 'assets/cat-computer.jpg'
     }
   ];
 

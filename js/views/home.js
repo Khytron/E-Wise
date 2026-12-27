@@ -139,34 +139,33 @@
     if (mock === 'mobile-backup') {
       return (
         '<div class="recycle-mockup recycle-mockup-dark" aria-hidden="true">' +
-          '<div class="recycle-mock-statusbar"><span>9:41</span><span>Samsung Cloud • 5G</span></div>' +
-          '<p class="recycle-mock-heading">Back up data</p>' +
-          '<p class="recycle-mock-sub">Save your essentials before wiping this phone.</p>' +
+          '<p class="recycle-mock-heading">Back up your data</p>' +
           '<div class="recycle-mock-rows">' +
-            '<div class="recycle-mock-row"><span>Contacts &amp; Call Logs</span><span class="recycle-mock-toggle"></span></div>' +
-            '<div class="recycle-mock-row"><span>Photos &amp; Videos</span><span class="recycle-mock-toggle"></span></div>' +
-            '<div class="recycle-mock-row"><span>Messages &amp; WhatsApp</span><span class="recycle-mock-toggle"></span></div>' +
+            '<div class="recycle-mock-row" style="flex-direction:column;align-items:flex-start;gap:4px;padding:12px;">' +
+              '<strong style="font-size:0.9rem;color:#fff;">Temporary cloud backup</strong>' +
+              '<span style="font-size:0.74rem;color:#b8c4d4;line-height:1.35;">Back up unlimited data to cloud storage for up to 30 days or restore data you\'ve backed up.</span>' +
+            '</div>' +
+            '<div class="recycle-mock-row" style="flex-direction:column;align-items:flex-start;gap:4px;padding:12px;">' +
+              '<strong style="font-size:0.9rem;color:#fff;">External storage backup</strong>' +
+              '<span style="font-size:0.74rem;color:#b8c4d4;line-height:1.35;">Back up data to a USB storage device or computer before resetting.</span>' +
+            '</div>' +
           '</div>' +
-          '<div class="recycle-mock-btn-primary">Back up now</div>' +
         '</div>'
       );
     }
 
     if (mock === 'mobile-signout') {
       return (
-        '<div class="recycle-mockup recycle-mockup-light" aria-hidden="true">' +
-          '<div class="recycle-mock-win-titlebar"><span>Settings</span><span style="margin-left:auto;opacity:0.65;">Accounts &amp; backup</span></div>' +
-          '<div class="recycle-mock-win-body">' +
-            '<div class="recycle-mock-account">' +
-              '<span class="recycle-mock-avatar">UM</span>' +
-              '<div class="recycle-mock-acct-meta">' +
-                '<div class="recycle-mock-acct-name">Google / Samsung Account</div>' +
-                '<div class="recycle-mock-acct-email">student@siswa.um.edu.my</div>' +
-              '</div>' +
+        '<div class="recycle-mockup recycle-mockup-dark" aria-hidden="true">' +
+          '<div class="recycle-mock-rows">' +
+            '<div class="recycle-mock-row" style="padding:12px;">' +
+              '<div><strong style="display:block;font-size:0.9rem;color:#fff;">Profile info</strong><span style="font-size:0.74rem;color:#b8c4d4;">Account ID &bull; Places &bull; Personal info</span></div>' +
             '</div>' +
-            '<div class="recycle-mock-signout-row">' +
-              '<span>Sign out of account</span>' +
-              '<span class="recycle-mock-signout-pill">Tap here &rarr;</span>' +
+            '<div class="recycle-mock-row" style="padding:12px;">' +
+              '<div><strong style="display:block;font-size:0.9rem;color:#fff;">Family</strong><span style="font-size:0.74rem;color:#b8c4d4;">Share more with your family.</span></div>' +
+            '</div>' +
+            '<div class="recycle-mock-row" style="padding:12px;justify-content:center;border:1.5px solid #ef6f6f;background:rgba(239,111,111,0.14);">' +
+              '<span style="color:#ff9e9e;font-weight:700;font-size:0.9rem;">&rarr; Sign out</span>' +
             '</div>' +
           '</div>' +
         '</div>'
@@ -175,16 +174,11 @@
 
     if (mock === 'mobile-reset') {
       return (
-        '<div class="recycle-mockup recycle-mockup-light" aria-hidden="true">' +
-          '<div class="recycle-mock-win-titlebar"><span>Factory data reset</span></div>' +
-          '<div class="recycle-mock-win-body">' +
-            '<p class="recycle-mock-heading" style="color:#1f2c47;">Erase all data from device</p>' +
-            '<ul class="recycle-mock-reset-list">' +
-              '<li>Google &amp; cloud accounts</li>' +
-              '<li>System and app data</li>' +
-              '<li>Downloaded apps, photos &amp; files</li>' +
-            '</ul>' +
-            '<div class="recycle-mock-btn-danger">Reset &amp; Delete All</div>' +
+        '<div class="recycle-mockup recycle-mockup-dark" aria-hidden="true">' +
+          '<div class="recycle-mock-statusbar" style="border-bottom:1px solid rgba(255,255,255,0.12);padding-bottom:8px;margin-bottom:10px;"><span style="font-weight:700;font-size:0.95rem;color:#fff;">&lsaquo; Reset</span></div>' +
+          '<div class="recycle-mock-row" style="flex-direction:column;align-items:flex-start;gap:4px;padding:12px;">' +
+            '<strong style="font-size:0.9rem;color:#fff;">Factory data reset</strong>' +
+            '<span style="font-size:0.74rem;color:#b8c4d4;line-height:1.35;">Reset your phone to its factory default settings. This will erase all data, including files and downloaded apps.</span>' +
           '</div>' +
         '</div>'
       );
@@ -271,12 +265,7 @@
       );
     }
 
-    return (
-      '<div class="recycle-step-tip">' +
-        icon('checkCircle') +
-        '<span>Complete this quick check before clicking <strong>Next Step</strong> to continue your recycling preparation.</span>' +
-      '</div>'
-    );
+    return '';
   }
 
   /* ------------------------------------------------------------------------
@@ -322,7 +311,7 @@
             '</a>' +
             '<span class="hero-eyebrow">University of Malaya</span>' +
             '<h1 class="hero-title">Small Devices, Big Environmental Impacts</h1>' +
-            '<p class="hero-subtitle">Turn unwanted gadgets into a positive impact for our campus. Recycle responsibly, give working electronics a second life, or report improper e-waste disposal around UM.</p>' +
+            '<p class="hero-subtitle">Not sure what to do with your old electronics? We\'re here to help! Explore simple ways to manage your e-waste and take a small step towards a more sustainable future.</p>' +
             '<div class="hero-cta-group">' +
               '<a class="hero-cta" href="#guide">' +
                 '<span>Get Started</span>' +
@@ -339,10 +328,10 @@
           '</div>' +
           '<div class="hero-visual" aria-hidden="true">' +
             '<div class="hero-strip hero-strip-left">' +
-              '<img class="hero-strip-img" src="assets/hero-pcb.svg" alt="" onerror="this.style.display=\'none\'">' +
+              '<img class="hero-strip-img" src="assets/hero-pcb.jpg" alt="" onerror="this.style.display=\'none\'">' +
             '</div>' +
             '<div class="hero-strip hero-strip-right">' +
-              '<img class="hero-strip-img" src="assets/hero-pcb.svg" alt="" onerror="this.style.display=\'none\'">' +
+              '<img class="hero-strip-img" src="assets/hero-pcb.jpg" alt="" onerror="this.style.display=\'none\'">' +
             '</div>' +
           '</div>' +
         '</div>' +
@@ -384,7 +373,7 @@
       '<section class="guide-page">' +
         '<header class="guide-header">' +
           '<h1 class="guide-title">Waste Less, Think Wise.</h1>' +
-          '<p class="guide-subtitle">Select your electronic device and choose whether to recycle it safely or resell it to give it a second life.</p>' +
+          '<p class="guide-subtitle">Turn unwanted electronics into opportunities for a greener tomorrow. Explore responsible disposal methods and make every device count.</p>' +
         '</header>' +
 
         '<section class="guide-card" id="guide-step-1" aria-labelledby="guide-step-1-heading">' +
@@ -392,6 +381,7 @@
             '<span>Step 1 : Select your device</span>' +
             '<span class="guide-step-status" id="guide-selected-badge" hidden></span>' +
           '</h2>' +
+          '<p class="guide-step-sub">Choose the type of electronic device you wish to manage.</p>' +
           '<div class="guide-device-grid">' + cardsHtml + '</div>' +
           '<div class="guide-other-bar' + (selectedCat === 'other' && customName.trim() ? ' is-selected' : '') + '" id="guide-other-bar">' +
             '<span class="guide-other-icon" aria-hidden="true">' + icon('more') + '</span>' +
@@ -405,6 +395,7 @@
           '<h2 class="guide-step-heading" id="guide-step-2-heading">' +
             '<span>Step 2 : Choose your preferred action</span>' +
           '</h2>' +
+          '<p class="guide-step-sub">What would you like to do with your device?</p>' +
           '<div class="guide-action-list">' +
             '<button type="button" class="guide-action-row' + (savedAction === 'recycle' ? ' is-selected' : '') + '" data-action="recycle">' +
               '<span class="guide-action-icon" aria-hidden="true">' + icon('recycle') + '</span>' +
@@ -575,8 +566,8 @@
       '<section class="recycle-page">' +
         '<a class="recycle-back-link" href="#guide">' + icon('arrowLeft') + '<span>Back to E-Waste Guide</span></a>' +
         '<header class="recycle-header">' +
-          '<h1 class="recycle-title">Recycle Responsibly</h1>' +
-          '<p class="recycle-subtitle">Follow each preparation step in order to safely prepare your device before drop-off or pick-up.</p>' +
+          '<h1 class="recycle-title">Recycle Responsibly.</h1>' +
+          '<p class="recycle-subtitle">Follow our simple step-by-step guide to prepare your electronic device for responsible recycling.</p>' +
         '</header>' +
 
         '<div class="recycle-summary-card">' +
@@ -677,7 +668,8 @@
     }
 
     function renderSteps(scrollToIdx) {
-      var html = '<h2 class="recycle-section-label">Step 1 : Prepare Your Device</h2>';
+      var html = '<h2 class="recycle-section-label">Step 1 : Prepare Your Device</h2>' +
+        '<p class="guide-step-sub" style="margin-top:-6px;">Before sending your device for recycling, complete these preparation steps.</p>';
 
       for (var i = 0; i <= Math.min(state.maxUnlocked, steps.length - 1); i++) {
         var step = steps[i];
@@ -1008,7 +1000,7 @@
         '<a class="recycle-back-link" href="#' + esc(backRoute) + '">' + icon('arrowLeft') + '<span>Back</span></a>' +
         '<header class="map-header">' +
           '<h1 class="map-title">Nearby Collection Point</h1>' +
-          '<p class="map-subtitle">Explore authorised e-waste drop-off locations near University of Malaya, Petaling Jaya, Kuala Lumpur, and Cyberjaya.</p>' +
+          '<p class="map-subtitle">Locate available e-waste collection point around UM or your preferred area.</p>' +
         '</header>' +
 
         '<div class="map-search-bar">' +

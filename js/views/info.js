@@ -34,10 +34,10 @@
   ];
 
   var DEFAULT_CAT_IMAGE = {
-    basics: 'assets/info-basics.svg',
-    'recycling-guide': 'assets/info-recycle.svg',
-    news: 'assets/info-news.svg',
-    tips: 'assets/info-tips.svg'
+    basics: 'assets/info-basics-1.jpg',
+    'recycling-guide': 'assets/info-recycle-1.jpg',
+    news: 'assets/info-news-1.jpg',
+    tips: 'assets/info-tips-1.jpg'
   };
 
   var BIN_META = {
@@ -131,7 +131,7 @@
       '<section class="info-page">' +
         '<header class="info-header">' +
           '<h1 class="info-title">E-Waste Information Hub</h1>' +
-          '<p class="info-subtitle">Explore practical guides, local updates, and everyday tips to build smarter electronic waste habits and responsible disposal practices across campus.</p>' +
+          '<p class="info-subtitle">Learn more about electronic waste, responsible disposal and recycling practices.</p>' +
         '</header>' +
 
         '<h2 class="info-section-title">Explore Categories</h2>' +
@@ -189,7 +189,7 @@
     var hubMeta = HUB_CARDS.filter(function (c) { return c.id === cat.id; })[0];
     var iconName = cat.icon || (hubMeta && hubMeta.icon) || 'book';
     var subtitle = cat.subtitle || cat.description || (hubMeta && hubMeta.description) || '';
-    var defaultImg = DEFAULT_CAT_IMAGE[cat.id] || 'assets/info-basics.svg';
+    var defaultImg = DEFAULT_CAT_IMAGE[cat.id] || 'assets/info-basics-1.jpg';
 
     container.innerHTML =
       '<section class="info-page">' +
@@ -250,7 +250,7 @@
 
     var catId = art.categoryId || art.category || 'basics';
     var cat = findCategory(catId) || { id: catId, title: 'Information Hub' };
-    var imgSrc = safeImage(art.image, DEFAULT_CAT_IMAGE[catId] || 'assets/info-basics.svg');
+    var imgSrc = safeImage(art.image, DEFAULT_CAT_IMAGE[catId] || 'assets/info-basics-1.jpg');
     var paragraphs = normalizeParagraphs(art.body || art.content || art.paragraphs || art.summary || '');
     var readLabel = art.readTime ? String(art.readTime) : '3 min read';
     var dateLabel = art.publishedDate ? ' • ' + String(art.publishedDate) : '';

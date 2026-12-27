@@ -43,8 +43,9 @@
 }
 
 .hero-logo-box {
-  width: 58px;
-  height: 58px;
+  width: 62px;
+  height: 62px;
+  padding: 4px;
   border-radius: 16px;
   background: var(--color-white, #ffffff);
   color: var(--color-green, #26532b);
@@ -56,8 +57,8 @@
 }
 
 .hero-logo-box svg {
-  width: 34px;
-  height: 34px;
+  width: 100%;
+  height: 100%;
 }
 
 .hero-brand-text {
@@ -83,15 +84,15 @@
 .hero-eyebrow {
   display: inline-flex;
   align-items: center;
-  padding: 7px 18px;
+  padding: 7px 22px;
   border-radius: 999px;
-  border: 1.8px solid var(--color-green, #26532b);
+  border: 2.2px solid var(--color-green, #26532b);
   color: var(--color-green, #26532b);
   font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  background: rgba(211, 249, 216, 0.28);
+  background: rgba(255, 255, 255, 0.55);
 }
 
 .hero-title {
@@ -217,23 +218,21 @@
 
 .hero-strip-img {
   position: absolute;
-  top: 0;
+  inset: 0;
+  width: 100%;
   height: 100%;
-  width: calc(200% + 22px);
-  max-width: none;
   object-fit: cover;
-  object-position: center;
   display: block;
   user-select: none;
   pointer-events: none;
 }
 
 .hero-strip-left .hero-strip-img {
-  left: 0;
+  object-position: 18% center;
 }
 
 .hero-strip-right .hero-strip-img {
-  right: 0;
+  object-position: 82% center;
 }
 
 .hero-strip::after {
@@ -306,7 +305,7 @@
 }
 
 .guide-step-heading {
-  margin: 0 0 20px;
+  margin: 0 0 6px;
   font-size: clamp(1.22rem, 2vw, 1.48rem);
   font-weight: 700;
   color: var(--color-green, #26532b);
@@ -315,6 +314,12 @@
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
+}
+
+.guide-step-sub {
+  margin: 0 0 18px;
+  font-size: 0.94rem;
+  color: var(--color-navy-muted, #4a5872);
 }
 
 .guide-step-status {
@@ -338,77 +343,56 @@
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  padding: 16px 14px 18px;
-  border-radius: 18px;
-  border: 2.5px solid #e1e6ec;
-  background: var(--color-surface-soft, #dfe5ec);
+  padding: 0;
+  border: 0;
+  background: transparent;
   cursor: pointer;
   text-align: center;
   font-family: inherit;
   color: var(--color-navy, #1f2c47);
-  transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.18s ease;
 }
 
 .guide-device-card:hover {
   transform: translateY(-3px);
-  border-color: var(--color-orange, #f8a53d);
-  background: #edf1f5;
 }
 
 .guide-device-card:focus-visible {
   outline: 3px solid var(--color-orange, #f8a53d);
-  outline-offset: 2px;
-}
-
-.guide-device-card.is-selected {
-  border-color: var(--color-orange, #f8a53d);
-  background: #fff7eb;
-  box-shadow: 0 0 0 4px rgba(248, 165, 61, 0.22), 0 12px 24px rgba(248, 165, 61, 0.18);
-}
-
-.guide-device-check {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--color-orange, #f8a53d);
-  color: var(--color-white, #ffffff);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  opacity: 0;
-  transform: scale(0.75);
-  transition: opacity 0.18s ease, transform 0.18s ease;
-}
-
-.guide-device-check svg {
-  width: 17px;
-  height: 17px;
-}
-
-.guide-device-card.is-selected .guide-device-check {
-  opacity: 1;
-  transform: scale(1);
+  outline-offset: 4px;
+  border-radius: 18px;
 }
 
 .guide-device-thumb {
   width: 100%;
   aspect-ratio: 4 / 3;
-  border-radius: 12px;
+  border-radius: 18px;
   overflow: hidden;
+  border: 2.2px solid var(--color-green, #26532b);
   background: var(--color-white, #ffffff);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px;
+  padding: 6px;
+  box-shadow: 0 4px 12px rgba(31, 44, 71, 0.06);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.guide-device-card:hover .guide-device-thumb {
+  border-color: var(--color-orange, #f8a53d);
+}
+
+.guide-device-card.is-selected .guide-device-thumb {
+  border-color: var(--color-orange, #f8a53d);
+  border-width: 2.6px;
+  box-shadow: 0 0 0 4px rgba(248, 165, 61, 0.24), 0 10px 22px rgba(248, 165, 61, 0.2);
 }
 
 .guide-device-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: 12px;
   display: block;
 }
 
@@ -516,8 +500,8 @@
   gap: 18px;
   padding: 20px 24px;
   border-radius: 18px;
-  border: 2px solid #dde3ea;
-  background: var(--color-surface-soft, #dfe5ec);
+  border: 2px solid var(--color-green, #26532b);
+  background: var(--color-white, #ffffff);
   color: var(--color-navy, #1f2c47);
   cursor: pointer;
   text-align: left;
