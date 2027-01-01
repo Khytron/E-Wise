@@ -467,6 +467,12 @@
   font-weight: 600;
 }
 
+.sell-prefill-note svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
 /* Post Success (#post-success) & Report Success (#report/success) */
 .sell-success-card,
 .report-success-card,
